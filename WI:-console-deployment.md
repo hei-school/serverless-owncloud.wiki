@@ -8,7 +8,13 @@ OwnCloud is an open-source project to host and sync files, and is used as an ope
   - One for the Lambda: allowing HTTP traffic from any source
   - One for the EFS: allowing NFS connections from the IP range of the VPC
 
-* Create the EFS, navigate to EFS Service in the AWS Console
+* Create an IAM role for the Lambda with the following policies
+  - AWSLambdaBasicExecutionRole
+  - AWSLambdaVPCAccessExecutionRole 
+  - AmazonElasticFileSystemClientFullAccess
+
+# Create the EFS
+* Navigate to EFS Service in the AWS Console and create a new file system
   - In the Network Access, select the VPC, the two subnets and the security group you created earlier
   - Add additional policies if needed
 
