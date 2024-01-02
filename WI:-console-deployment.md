@@ -1,25 +1,14 @@
-# About serverless-owncloud 
-OwnCloud is an open-source project to host and sync files, and is used as an open alternative to services like Dropbox. This wiki will serve as a guide on "How to deploy Owncloud on AWS using the concept of serverless to reudce the costs".
+# Introduction
+This guide will help through the deployment of an OwnCloud server using Amazon S3 as primary object storage and Onlyoffice as collaborative suite.
+OwnCloud is an open-source platform for storing and sharing files and applications online.In this guide we'll deploy the official Docker image for [OwnCloud Server](https://hub.docker.com/r/owncloud/server/) on AWS using Amazon Elastic Container Service (ECS), then configure our container to use Amazon S3 as primary object storage and finally, integrate OnlyOffice as collaborative suite, which will allow us to manage specific files such as Documents, Spreadsheets and Forms and then store them on our S3 bucket.
 
-# Prepare the environment
-* Create a VPC with at least two (02) private subnets with an Internet connection provided by a NAT Gateway
+# Prerequisites
+Before you start, there's a couple of things that we'll use in this guide and that you should have on your local machine: 
+- An AWS Account or IAM User with all the required permissions, we'll assume that you have Administrator Access
+- AWS CLI installed and configured with the right access keys
+- Docker
 
-* Create two security groups:
-  - One for the Lambda: allowing HTTP traffic from any source
-  - One for the EFS: allowing NFS connections from the IP range of the VPC
 
-* Create an IAM role for the Lambda with the following policies
-  - AWSLambdaBasicExecutionRole
-  - AWSLambdaVPCAccessExecutionRole 
-  - AmazonElasticFileSystemClientFullAccess
 
-# Create the EFS
-* Navigate to EFS Service in the AWS Console and create a new file system
-  - In the Network Access, select the VPC, the two subnets and the security group you created earlier
-  - Add additional policies if needed
 
-* Create the EFS's access point
-  - Select the file system you created earlier
-  - Specify the path of the root directory for your file system (default to /)
-  - Configure the user that will be used for every connection to the EFS (Ex: UID: 1001, gID: 1001)
-  - Specify the permissions and ownership of your root directory (Ex: Owner: 1001, gOwner: 1001, Permissions: 770)
+
