@@ -11,7 +11,7 @@ Before you start, there's a couple of things that we'll use in this guide and th
 
 # Setup Amazon ECS Cluster
 The first thing we need to do is to create the ECS Cluster which will run our Oc and OF tasks, for our infrastructure we'll use **AWS Fargate** which is serverless
-![Fargate Screenshot](https://drive.google.com/file/d/193Ea1BKnjVJKYuuunx8pe7QMStMmPHb3/view?usp=drive_link)
+![Fargate Screenshot](https://drive.google.com/file/d/1KSdIgCK-ze-HwmRbZXnHal-DMh8trrq5/view?usp=sharing)
 
 
 
