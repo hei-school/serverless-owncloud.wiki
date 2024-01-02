@@ -1,5 +1,6 @@
 # Introduction
 This guide will help through the deployment of an OwnCloud server using Amazon S3 as primary object storage and Onlyoffice as collaborative suite.
+
 OwnCloud is an open-source platform for storing and sharing files and applications online.In this guide we'll deploy the official Docker image for [OwnCloud Server](https://hub.docker.com/r/owncloud/server/) on AWS using Amazon Elastic Container Service (ECS), then configure our container to use Amazon S3 as primary object storage and finally, integrate OnlyOffice as collaborative suite, which will allow us to manage specific files such as Documents, Spreadsheets and Forms and then store them on our S3 bucket.
 
 # Prerequisites
