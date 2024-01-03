@@ -12,7 +12,7 @@ Before you start, there's a couple of things that we'll use in this guide and th
 # Setup Amazon ECS Cluster
 The first thing we need to do is to create the ECS Cluster which will run our Oc and OF tasks, for our infrastructure we'll use **AWS Fargate** which is serverless
 
-![](https://github.com/hei-school/serverless-owncloud/blob/master/Screenshots/oc-container.png)
+![](https://github.com/hei-school/serverless-owncloud/blob/master/Screenshots/cluster.png)
 
 # Deploy OwncloudServer
 1. The first thing we need to do is to create a Task Definition, which is basically, a list of all the containers that we'll use with their configurations
